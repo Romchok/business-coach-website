@@ -27,3 +27,6 @@ yarn.lock
 # Другие
 *.bak
 *.backup
+
+# Локальные инструкции (не для GitHub)
+GITHUB_SETUP.md
