@@ -1,0 +1,29 @@
+# Системные файлы
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Временные файлы
+*.tmp
+*.temp
+*.log
+
+# IDE файлы
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Зависимости (если будут добавлены)
+node_modules/
+package-lock.json
+yarn.lock
+
+# Конфигурационные файлы с личными данными
+.env
+.env.local
+.env.production
+
+# Другие
+*.bak
+*.backup

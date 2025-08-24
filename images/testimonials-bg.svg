@@ -1,0 +1,38 @@
+<svg width="1200" height="400" viewBox="0 0 1200 400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="testimonialGradient1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#4a6fa5;stop-opacity:0.02" />
+      <stop offset="100%" style="stop-color:#5a7bb5;stop-opacity:0.04" />
+    </linearGradient>
+    <linearGradient id="testimonialGradient2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#4a6fa5;stop-opacity:0.03" />
+      <stop offset="100%" style="stop-color:#5a7bb5;stop-opacity:0.05" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Фоновые элементы -->
+  <rect x="0" y="0" width="1200" height="400" fill="url(#testimonialGradient1)"/>
+  
+  <!-- Декоративные элементы в стиле кавычек -->
+  <text x="80" y="120" font-family="serif" font-size="120" fill="#4a6fa5" opacity="0.08">"</text>
+  <text x="1120" y="280" font-family="serif" font-size="120" fill="#5a7bb5" opacity="0.08">"</text>
+  
+  <!-- Круги -->
+  <circle cx="200" cy="80" r="40" fill="url(#testimonialGradient2)"/>
+  <circle cx="1000" cy="100" r="50" fill="url(#testimonialGradient2)"/>
+  <circle cx="150" cy="320" r="35" fill="url(#testimonialGradient2)"/>
+  <circle cx="1050" cy="300" r="45" fill="url(#testimonialGradient2)"/>
+  
+  <!-- Тонкие линии -->
+  <line x1="0" y1="180" x2="150" y2="180" stroke="#4a6fa5" stroke-width="0.5" opacity="0.15"/>
+  <line x1="1050" y1="220" x2="1200" y2="220" stroke="#5a7bb5" stroke-width="0.5" opacity="0.15"/>
+  <line x1="0" y1="260" x2="120" y2="260" stroke="#4a6fa5" stroke-width="0.5" opacity="0.15"/>
+  <line x1="1080" y1="180" x2="1200" y2="180" stroke="#5a7bb5" stroke-width="0.5" opacity="0.15"/>
+  
+  <!-- Точки -->
+  <circle cx="350" cy="150" r="2" fill="#4a6fa5" opacity="0.12"/>
+  <circle cx="850" cy="200" r="2" fill="#5a7bb5" opacity="0.12"/>
+  <circle cx="450" cy="250" r="2" fill="#4a6fa5" opacity="0.12"/>
+  <circle cx="750" cy="300" r="2" fill="#5a7bb5" opacity="0.12"/>
+</svg>
+

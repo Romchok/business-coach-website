@@ -1,0 +1,94 @@
+<svg width="400" height="500" viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f5f5f0;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#e8e8e0;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="suitGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#4a6fa5;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#5a7bb5;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="tieGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#2c3e50;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#34495e;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Фон -->
+  <rect width="400" height="500" fill="url(#bgGradient)"/>
+  
+  <!-- Декоративные элементы фона -->
+  <circle cx="50" cy="80" r="30" fill="#4a6fa5" opacity="0.1"/>
+  <circle cx="350" cy="120" r="25" fill="#4a6fa5" opacity="0.08"/>
+  <circle cx="80" cy="420" r="35" fill="#4a6fa5" opacity="0.06"/>
+  
+  <!-- Голова -->
+  <ellipse cx="200" cy="150" rx="60" ry="70" fill="#f4d03f"/>
+  
+  <!-- Волосы -->
+  <path d="M 140 120 Q 200 80 260 120 Q 250 90 200 70 Q 150 90 140 120" fill="#2c3e50"/>
+  
+  <!-- Лицо -->
+  <ellipse cx="200" cy="150" rx="50" ry="60" fill="#f4d03f"/>
+  
+  <!-- Глаза -->
+  <ellipse cx="185" cy="140" rx="8" ry="12" fill="#2c3e50"/>
+  <ellipse cx="215" cy="140" rx="8" ry="12" fill="#2c3e50"/>
+  <ellipse cx="185" cy="140" rx="4" ry="6" fill="white"/>
+  <ellipse cx="215" cy="140" rx="4" ry="6" fill="white"/>
+  <ellipse cx="187" cy="138" rx="2" ry="3" fill="#2c3e50"/>
+  <ellipse cx="217" cy="138" rx="2" ry="3" fill="#2c3e50"/>
+  
+  <!-- Нос -->
+  <ellipse cx="200" cy="155" rx="3" ry="8" fill="#e67e22"/>
+  
+  <!-- Рот -->
+  <path d="M 190 170 Q 200 175 210 170" stroke="#e74c3c" stroke-width="2" fill="none"/>
+  
+  <!-- Уши -->
+  <ellipse cx="150" cy="150" rx="8" ry="15" fill="#f4d03f"/>
+  <ellipse cx="250" cy="150" rx="8" ry="15" fill="#f4d03f"/>
+  
+  <!-- Шея -->
+  <rect x="180" y="200" width="40" height="30" fill="#f4d03f"/>
+  
+  <!-- Костюм -->
+  <rect x="120" y="230" width="160" height="200" fill="url(#suitGradient)" rx="20"/>
+  
+  <!-- Рукава -->
+  <rect x="100" y="240" width="40" height="180" fill="url(#suitGradient)" rx="20"/>
+  <rect x="260" y="240" width="40" height="180" fill="url(#suitGradient)" rx="20"/>
+  
+  <!-- Руки -->
+  <ellipse cx="120" cy="420" rx="25" ry="35" fill="#f4d03f"/>
+  <ellipse cx="280" cy="420" rx="25" ry="35" fill="#f4d03f"/>
+  
+  <!-- Галстук -->
+  <path d="M 190 230 L 200 280 L 210 230 L 200 250 Z" fill="url(#tieGradient)"/>
+  
+  <!-- Карманы -->
+  <rect x="140" y="300" width="30" height="40" fill="none" stroke="white" stroke-width="2" rx="5"/>
+  <rect x="230" y="300" width="30" height="40" fill="none" stroke="white" stroke-width="2" rx="5"/>
+  
+  <!-- Пуговицы -->
+  <circle cx="200" cy="320" r="4" fill="white"/>
+  <circle cx="200" cy="340" r="4" fill="white"/>
+  <circle cx="200" cy="360" r="4" fill="white"/>
+  
+  <!-- Брюки -->
+  <rect x="130" y="430" width="140" height="70" fill="#2c3e50" rx="10"/>
+  
+  <!-- Ноги -->
+  <rect x="150" y="500" width="25" height="60" fill="#f4d03f"/>
+  <rect x="225" y="500" width="25" height="60" fill="#f4d03f"/>
+  
+  <!-- Обувь -->
+  <ellipse cx="162" cy="560" rx="20" ry="8" fill="#2c3e50"/>
+  <ellipse cx="237" cy="560" rx="20" ry="8" fill="#2c3e50"/>
+  
+  <!-- Декоративные линии -->
+  <line x1="50" y1="100" x2="80" y2="100" stroke="#4a6fa5" stroke-width="2" opacity="0.3"/>
+  <line x1="320" y1="150" x2="350" y2="150" stroke="#4a6fa5" stroke-width="2" opacity="0.3"/>
+  <line x1="70" y1="450" x2="100" y2="450" stroke="#4a6fa5" stroke-width="2" opacity="0.3"/>
+</svg>
+
